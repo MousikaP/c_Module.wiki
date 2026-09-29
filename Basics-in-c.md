@@ -49,5 +49,22 @@ high level language to **compiler **to object code/ machine code
 ## 1. documentation Section
 //-single line command
 /*.......*/-Multi line command
-## 2. Link section
+## 2. Link section (Headder files)
+
+#include<stdio.h> ---(printf-o/p,scanf-i/p)
+(# -PreProcessor,stdio-standard i/p,o/p,.h extention-headder file)
+
+#include<conio.h> --getch()
+(conio-console i/p,o/p)
+## 3. Definition section
+
+#define PI 3.14159
+#define max 1000
+
+## 4. Global declaration section
+`int a
+void sum()
+void mul()`
+
+
 
