@@ -1,7 +1,7 @@
 
 # Low Level Language vs High Level Language
 
-**## Low Level Language** ---
+** Low Level Language** ---
 + Machine Language ---(0's and 1's)  
 Easy to compile
 drawback is machine dependent and not understand by humans
@@ -11,7 +11,7 @@ Assembler is used to convert machine code
 easy to understand by human 
 drawback is machine dependent
 
-**## High Level Language**
+** High Level Language**
 ++ c,c++,java,python,.net
 very easy to  understand by humans
 machine independent
@@ -46,5 +46,8 @@ high level language to **compiler **to object code/ machine code
 12.used to develope or operate embedded system
 
 # Structures of c Program
-
+## 1. documentation Section
+//-single line command
+/*.......*/-Multi line command
+## 2. Link section
 
