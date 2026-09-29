@@ -62,9 +62,9 @@ high level language to **compiler **to object code/ machine code
 #define max 1000
 
 ## 4. Global declaration section
-`int a
-void sum()
-void mul()`
+`int a`
+`void sum()`
+`void mul()`
 
 
 
